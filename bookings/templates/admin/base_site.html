@@ -1,0 +1,13 @@
+{% extends "admin/base.html" %}
+
+{% block extrastyle %}
+<style>
+    /* Hides the collapsible left sidebar and forces the admin table to full width */
+    #changelist #changelist-filter {
+        display: none !important;
+    }
+    #changelist .results, #changelist .paginator, #toolbar {
+        width: 100% !important;
+    }
+</style>
+{% endblock %}
